@@ -1,0 +1,201 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.nikdo53",
+    "module": "tiny-multiblock-lib-neoforge-26.4",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "tiny-multiblock-lib-neoforge-26.4-4.0.1.jar",
+          "url": "tiny-multiblock-lib-neoforge-26.4-4.0.1.jar",
+          "size": 223548,
+          "sha512": "f17040adc1403efafa93d00464cca6b985b982ee48b79a5e0dae770a16b7431307fd035da3d4b209022fac3fe046829e3bbb93d098e57059a62a6237c75280ae",
+          "sha256": "270301b96b3fe808ee34526f28f38025174ec4d546f1db32352ca3a4fd9a32f7",
+          "sha1": "0b0cefabf5c21757c58f27c658a13edd950c436c",
+          "md5": "723f74788b0348b562e2ff309d3c622a"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "net.nikdo53",
+          "name": "neoforge",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tiny-multiblock-lib-neoforge-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib-neoforge-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib",
+          "version": "4.0.1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.nikdo53",
+          "module": "nikdo-color",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tiny-multiblock-lib-neoforge-26.4-4.0.1.jar",
+          "url": "tiny-multiblock-lib-neoforge-26.4-4.0.1.jar",
+          "size": 223548,
+          "sha512": "f17040adc1403efafa93d00464cca6b985b982ee48b79a5e0dae770a16b7431307fd035da3d4b209022fac3fe046829e3bbb93d098e57059a62a6237c75280ae",
+          "sha256": "270301b96b3fe808ee34526f28f38025174ec4d546f1db32352ca3a4fd9a32f7",
+          "sha1": "0b0cefabf5c21757c58f27c658a13edd950c436c",
+          "md5": "723f74788b0348b562e2ff309d3c622a"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "net.nikdo53",
+          "name": "neoforge",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tiny-multiblock-lib-neoforge-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib-neoforge-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib",
+          "version": "4.0.1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tiny-multiblock-lib-neoforge-26.4-4.0.1-sources.jar",
+          "url": "tiny-multiblock-lib-neoforge-26.4-4.0.1-sources.jar",
+          "size": 104184,
+          "sha512": "86bb05841c6bbb5e1b12291324ff3c7609f119d7b0b9f2e5e6690d0aed3408a01e9444f9895ce36e0c6b862996f2f1e56feb498ca1183e1f5776116c7cd095cc",
+          "sha256": "eca0c1efdb07f7285ed1a9d59be4202852b8dfc77d07af0329500cc513ed9930",
+          "sha1": "13066b054a4572c1477c62e4bea83eeaa49bd53c",
+          "md5": "18243e80e63fb32eded95c0fad2d1e72"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "net.nikdo53",
+          "name": "neoforge",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tiny-multiblock-lib-neoforge-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib-neoforge-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib",
+          "version": "4.0.1"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tiny-multiblock-lib-neoforge-26.4-4.0.1-javadoc.jar",
+          "url": "tiny-multiblock-lib-neoforge-26.4-4.0.1-javadoc.jar",
+          "size": 4678878,
+          "sha512": "0d20d3a7c886f90d31d9d568742036d959fc8a0d3f679bcb7f53f22063865db0a8617292acc5042d8002fa6a633bd68a1c1a89765c73766d05d87577b552e354",
+          "sha256": "d0181cb2c03eb470a433b2189da13c6dc2bad7221bb00cff754ac6554d43d1c3",
+          "sha1": "45aef83952b07f2840788cbe62ee73d355c0c34c",
+          "md5": "36c66ce8229d5fe1d03e8087f7f688ba"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "net.nikdo53",
+          "name": "neoforge",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tiny-multiblock-lib-neoforge-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib-neoforge-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib",
+          "version": "4.0.1"
+        }
+      ]
+    }
+  ]
+}

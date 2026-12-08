@@ -1,0 +1,217 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.nikdo53",
+    "module": "tiny-multiblock-lib-common-26.4",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tiny-multiblock-lib-common-26.4-4.0.1.jar",
+          "url": "tiny-multiblock-lib-common-26.4-4.0.1.jar",
+          "size": 187239,
+          "sha512": "4a9eb0b2ddcf297e16e04522d033d6dd594b7514a57803805214f41f3b2e274fb428186f03766bbe9c10780ab41e742cc8b286065dad0623c4c60c583914b263",
+          "sha256": "4902e21c664f180937f18a43b85fa94a6f1cf353ea3c1b716500a488379bda91",
+          "sha1": "5d0fc2365e5c6ba683567f72be1b31266918b5d4",
+          "md5": "07290587f7e6292939a5a254c1263e29"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "net.nikdo53",
+          "name": "common",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tiny-multiblock-lib-common-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib-common-26.4",
+          "version": "4.0.1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.nikdo53",
+          "module": "nikdo-color",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tiny-multiblock-lib-common-26.4-4.0.1.jar",
+          "url": "tiny-multiblock-lib-common-26.4-4.0.1.jar",
+          "size": 187239,
+          "sha512": "4a9eb0b2ddcf297e16e04522d033d6dd594b7514a57803805214f41f3b2e274fb428186f03766bbe9c10780ab41e742cc8b286065dad0623c4c60c583914b263",
+          "sha256": "4902e21c664f180937f18a43b85fa94a6f1cf353ea3c1b716500a488379bda91",
+          "sha1": "5d0fc2365e5c6ba683567f72be1b31266918b5d4",
+          "md5": "07290587f7e6292939a5a254c1263e29"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "net.nikdo53",
+          "name": "common",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tiny-multiblock-lib-common-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib-common-26.4",
+          "version": "4.0.1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tiny-multiblock-lib-common-26.4-4.0.1-sources.jar",
+          "url": "tiny-multiblock-lib-common-26.4-4.0.1-sources.jar",
+          "size": 95115,
+          "sha512": "8a61cf1c74d3f9f1bb843819d106f02e3fddd40e33a9a44cf2dca0d25ef66d40fdf8176dfaa5623617c8ebf8744859a45dac1d49863292d7d2936ec96a568d06",
+          "sha256": "277a2d461f230c6a827c982c5483aeae836f92d22c99329fb351102246b947c3",
+          "sha1": "e9aa01f77349b0c522b4e1effe5e9b5ed19ebe6e",
+          "md5": "d3671bc91bf517b42da012c200de0de6"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "net.nikdo53",
+          "name": "common",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tiny-multiblock-lib-common-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib-common-26.4",
+          "version": "4.0.1"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tiny-multiblock-lib-common-26.4-4.0.1-javadoc.jar",
+          "url": "tiny-multiblock-lib-common-26.4-4.0.1-javadoc.jar",
+          "size": 4623849,
+          "sha512": "72a08d208567f01afb6ca362aef057a5b9a7867dc57ec3d2d201a93c5ba4b9a8ce853774cd30c235a964fcfe5a7aba2d49d632721b0eae96b60ac0f791c0e33b",
+          "sha256": "7ef61443398ee1b05655ae391559ef1b41e5babdb9f666cb12b1e80c2cc6f4ad",
+          "sha1": "92fbed657039c2d6f84c565ba55465d7d2e9608c",
+          "md5": "7e58dd91df2c429ecdb31553f292bb25"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "net.nikdo53",
+          "name": "common",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tiny-multiblock-lib-common-26.4",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib",
+          "version": "4.0.1"
+        },
+        {
+          "group": "net.nikdo53",
+          "name": "tinymultiblocklib-common-26.4",
+          "version": "4.0.1"
+        }
+      ]
+    }
+  ]
+}
